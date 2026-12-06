@@ -10,7 +10,7 @@
 
 > **Explore how schedule-driven cash flow works in the free 2-minute browser sandbox below. When you are ready to run real jobs offline, keep private bid data on your own PC, and reuse a battle-tested master template across every project, get the full Excel workbook.**
 >
-> **🌐 Test the Logic Free (2-Min Web Sandbox)** → [Launch the Interactive Construction Cash Flow Web Demo](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
+> **🌐 Test the Logic Free (2-Min Web Sandbox)** → [Launch the Interactive Construction Cash Flow Web Demo](https://hyvoid.github.io/Construction-Cash-Flow-schedule/)
 >
 > **📥 Get the Full Reusable Excel Workbook (.xlsx)** → [View Full Details & Download on Theseus Workshop](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=github_readme&utm_campaign=cash_curve) *(One-time purchase · No monthly SaaS fees · Actively maintained & bug-fixed)*
 
@@ -128,7 +128,7 @@ Want to verify how the schedule-to-cash engine behaves before committing? Test t
 | **Printable Gantt & S-Curve Views** | Basic screen view | **Yes — clean views for owners, lenders & AIA prep** |
 | **Pricing & Maintenance** | Free | **One-time purchase · Ongoing bug fixes & updates** |
 
-- **🌐 Test the Logic Free:** [Launch Interactive Browser Sandbox](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
+- **🌐 Test the Logic Free:** [Launch Interactive Browser Sandbox](https://hyvoid.github.io/Construction-Cash-Flow-schedule/)
 - **📥 Ready to Run This on Real Jobs?** → [**Get the Complete Reusable Excel Workbook (.xlsx)**](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=github_readme&utm_campaign=cash_curve)
 
 ---
