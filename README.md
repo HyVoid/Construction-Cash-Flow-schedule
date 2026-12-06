@@ -486,7 +486,6 @@ Every workbook in our catalog is built around three commitments:
 
 ## Follow Theseus Workshop
 
-Optional: follow the publisher beyond this product.
 
 - **Brand Journal:** [Learn our magic](https://blog.theseusworkshop.com/)
 - **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
