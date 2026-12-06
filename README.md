@@ -436,7 +436,6 @@ The core calculation engine generates a `SEQUENCE`-based timeline (capped at 208
 - Manual weights are informational only; curves are strictly amount-based.
 - Charts on `04_MODULE_B`, `07_SCENARIO`, and `08_REPORT` bind to fixed ranges (first 60 periods on `07_SCENARIO` and `08_REPORT`; verify the series range on `04_MODULE_B` for very long timelines).
 - One baseline snapshot stored at a time. Save a separate workbook copy to archive earlier baselines.
-- {{TESTED_IN_EXCEL_STATEMENT}}
 
 </details>
 
