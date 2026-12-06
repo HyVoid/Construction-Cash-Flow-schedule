@@ -22,9 +22,9 @@
 >
 > - **🌐 Try the Core Logic Free (2-Min Web Sandbox):** [Launch Interactive Construction Cash Flow Web Demo](https://hyvoid.github.io/Construction-Cash-Flow-schedule/)
 > - **📥 Get the Free Core Workbook (`.xlsx` — Free / $0):**
->   - Order directly for **$0** on the [Theseus Workshop Store]({{FREE_PRODUCT_PAGE_URL}}).
+>   - Order directly for **$0** on the [Theseus Workshop Store](https://theseusworkshop.com/l/cfiphb).
 >   - *Store checkout not convenient?* Leave your **email address** and **this repository name (`Schedule-Driven-Construction-Cash-Curve-Workbook`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a free Google Sheets download link within **24 hours**.
-> - **🚀 Get the Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** [View Full Details on Theseus Workshop]({{PAID_PRODUCT_PAGE_URL}}) — includes everything in Free Core, four additional sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`), and the bundled `Sample_Data_Pack.xlsx`.
+> - **🚀 Get the Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** [View Full Details on Theseus Workshop](https://theseusworkshop.com/l/cfiphb) — includes everything in Free Core, four additional sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`), and the bundled `Sample_Data_Pack.xlsx`.
 
 **Before you start**
 
