@@ -1,10 +1,4 @@
-<!--
-  Shared README for Free Core and Full Version:
-  Schedule-Driven Construction Cash Curve Workbook (Excel Template)
-  Replace all {{TOKEN}} placeholders before publishing.
-  Note: Original store URL from earlier draft was:
-  https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=github_readme&utm_campaign=cash_curve
--->
+
 
 # Schedule-Driven Construction Cash Curve Workbook (Excel Template — Free Core & Full Version): Gantt Schedule, Cash Flow Forecast, S-Curve, Diagnostics & Baseline Comparison
 
