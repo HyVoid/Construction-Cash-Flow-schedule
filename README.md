@@ -117,20 +117,18 @@ Designed so you can open it on a busy morning and walk into an afternoon review 
 
 ## Try the Free Demo vs. Get the Full Excel Workbook (.xlsx)
 
-Want to verify how the schedule-to-cash engine behaves before committing? Test the logic in your browser first, or inspect the tab layout in Google Sheets.
+Want to verify how the schedule-to-cash engine behaves before committing? Test the logic in your browser first.
 
-| Capability | Free Browser Web Demo | Google Sheets Layout Preview | Full Excel Workbook (`.xlsx`) |
-| :--- | :--- | :--- | :--- |
-| **Best For** | Testing the S-curve logic in 2 minutes | Quick visual look at tabs & layout | Real bids, active jobs & client/lender reports |
-| **Offline Bid & Margin Privacy** | Runs in browser | Cloud read-only preview | **100% Offline — confidential pricing stays on your PC** |
-| **Save & Reuse Unlimited Projects** | Session-only sandbox | Read-only preview | **Yes — unlimited local project copies** |
-| **Complete Dynamic Array Engine** | Simplified web version | Static preview\* | **Full native Excel engine + automated audit controls** |
-| **Printable Gantt & S-Curve Views** | Basic screen view | Preview only | **Yes — clean views for owners, lenders & AIA prep** |
-| **Pricing & Maintenance** | Free | Free | **One-time purchase · Ongoing bug fixes & updates** |
+| Capability | Free Browser Web Demo | Full Excel Workbook (`.xlsx`) |
+| :--- | :--- | :--- |
+| **Best For** | Testing the S-curve logic in 2 minutes | Real bids, active jobs & client/lender reports |
+| **Offline Bid & Margin Privacy** | Runs in browser | **100% Offline — confidential pricing stays on your PC** |
+| **Save & Reuse Unlimited Projects** | Session-only sandbox | **Yes — unlimited local project copies** |
+| **Complete Dynamic Array Engine** | Simplified web version | **Full native Excel engine + automated audit controls** |
+| **Printable Gantt & S-Curve Views** | Basic screen view | **Yes — clean views for owners, lenders & AIA prep** |
+| **Pricing & Maintenance** | Free | **One-time purchase · Ongoing bug fixes & updates** |
 
 - **🌐 Test the Logic Free:** [Launch Interactive Browser Sandbox](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
-- **👀 Inspect the Tab Structure:** [View Read-Only Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1cosaKeNFCte7ThkHfIxc985elPG_3twP/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
-  > *\*Compatibility Note: To eliminate manual formula dragging, the real `.xlsx` workbook uses modern Microsoft Excel dynamic array functions (`MAKEARRAY`, `SCAN`, `LET`, `HSTACK`). Google Sheets does not support all of these native Excel functions in preview mode, which may cause `#NAME?` warnings in the read-only link. In **Microsoft Excel 365 or Excel 2021+ (Windows/Mac)**, all formulas calculate cleanly and automatically.*
 - **📥 Ready to Run This on Real Jobs?** → [**Get the Complete Reusable Excel Workbook (.xlsx)**](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=github_readme&utm_campaign=cash_curve)
 
 ---
