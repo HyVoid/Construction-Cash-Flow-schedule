@@ -495,7 +495,6 @@ Every workbook in our catalog is built around three commitments:
 
 Optional: follow the publisher beyond this product.
 
-<!-- Add only channels that are active and maintained, and remove unused lines before publishing. -->
 - **Brand Journal:** [Learn our magic](https://blog.theseusworkshop.com/)
 - **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
 - **Our store:** [Visit us for more tools and Free Cool things](https://theseusworkshop.com/)
