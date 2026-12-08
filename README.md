@@ -18,7 +18,9 @@
 > - **📥 Get the Free Core Workbook (`.xlsx` — Free / $0):**
 >   - Order directly for **$0** on the [Theseus Workshop Store](https://theseusworkshop.com/l/cfiphb).
 >   - *Store checkout not convenient?* Leave your **email address** and **this repository name (`Schedule-Driven-Construction-Cash-Curve-Workbook`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a free Google Sheets download link within **24 hours**.
-> - **🚀 Get the Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** [View Full Details on Theseus Workshop](https://theseusworkshop.com/l/cfiphb) — includes everything in Free Core, four additional sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`), and the bundled `Sample_Data_Pack.xlsx`.
+> - **🚀 Get the Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** [View Full Details on Theseus Workshop](https://theseusworkshop.com/l/cfiphb) — includes everything in Free Core, four additional sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`), and the bundled `Sample_Data_Pack.xlsx`.<img width="1920" height="890" alt="Snipaste_2026-12-08_09-35-31" src="https://github.com/user-attachments/assets/35490f90-3203-4319-8113-fd25cbebaff1" /><img width="1920" height="890" alt="Snipaste_2026-12-08_09-35-23" src="https://github.com/user-attachments/assets/592ae429-cee7-4f41-9d0a-b144ec6ce166" />
+
+
 
 **Before you start**
 
