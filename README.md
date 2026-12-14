@@ -11,7 +11,7 @@
 > **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/Construction-Cash-Flow-schedule/) — Explore a representative schedule-driven cash-curve workflow in your browser in about 2 minutes. This trial experience demonstrates how bid dates and allocation rules shape a planned-value S-curve; it does **not** include the full calculation workbook, local project saving, audit guardrails, or extended analysis modules of the Excel editions.
 >
 > **Use the Excel workbook:** Both the **Free Core ($0)** and the **Full Version** are available on the same [Theseus Workshop product page](https://theseusworkshop.com/l/cfiphb):
-> - **Free Core Workbook (`.xlsx` — Free / $0):** Order directly for **$0** on [Theseus Workshop](https://theseusworkshop.com/l/cfiphb). *Store checkout not convenient?* Leave your **email address** and **this repository name (`Schedule-Driven-Construction-Cash-Curve-Workbook`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request an alternative Google Sheets download link (sent within 24 hours).
+> - **Free Core Workbook (`.xlsx` — Free / $0):** Order directly for **$0** on [Theseus Workshop](https://theseusworkshop.com/l/cfiphb). *Store checkout not convenient?* Leave your **email address** and **this repository name (`Construction-Cash-Flow-schedule`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request an alternative Google Sheets download link (sent within 24 hours).
 > - **Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** Select the Full Version on [Theseus Workshop](https://theseusworkshop.com/l/cfiphb) to get everything in Free Core plus four read-only analysis and reporting sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`) and the bundled `Sample_Data_Pack.xlsx`.
 
 **Before you start**
@@ -482,7 +482,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 Related tools supporting adjacent stages of construction estimating, crew planning, and project execution:
 
-- **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-plumbing-estimating)** — Build the defensible, auditable bid price that becomes the Schedule of Values entered into this cash curve workbook.
+- **[commercial-plumbing-estimating](https://github.com/HyVoid/commercial-plumbing-estimating)** — Build the defensible, auditable bid price that becomes the Schedule of Values entered into this cash curve workbook.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast field crew demand and staffing gaps across a 12-month horizon when project dates shift and overlap.
 - **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Track labor cost allocation and profitability across active projects against your baseline plan.
 - **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Monitor payroll spending, contracted hours, overtime ratios, and workforce utilization before labor burn drifts off plan.
