@@ -456,7 +456,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions, workflow fit & Free Core link requests:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(to request the Free Core Google Sheets download link, leave your **email address** and **this repository name**)*
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook/issues/new?template=bug-report.yml) *(include your edition, affected sheet, Excel version, and steps to reproduce)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Construction-Cash-Flow-schedule/issues/new?template=bug-report.yml) *(include your edition, affected sheet, Excel version, and steps to reproduce)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 ### Privacy & Safe Examples
@@ -484,7 +484,7 @@ Related tools supporting adjacent stages of construction estimating, crew planni
 
 - **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — Build the defensible, auditable bid price that becomes the Schedule of Values entered into this cash curve workbook.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast field crew demand and staffing gaps across a 12-month horizon when project dates shift and overlap.
-- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Track labor cost allocation and profitability across active projects against your baseline plan.
+- **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Track labor cost allocation and profitability across active projects against your baseline plan.
 - **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Monitor payroll spending, contracted hours, overtime ratios, and workforce utilization before labor burn drifts off plan.
 
 ---
