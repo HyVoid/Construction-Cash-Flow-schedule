@@ -485,7 +485,7 @@ Related tools supporting adjacent stages of construction estimating, crew planni
 - **[commercial-plumbing-estimating](https://github.com/HyVoid/commercial-plumbing-estimating)** — Build the defensible, auditable bid price that becomes the Schedule of Values entered into this cash curve workbook.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast field crew demand and staffing gaps across a 12-month horizon when project dates shift and overlap.
 - **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Track labor cost allocation and profitability across active projects against your baseline plan.
-- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Monitor payroll spending, contracted hours, overtime ratios, and workforce utilization before labor burn drifts off plan.
+- **[workforce-payroll-planning-](https://github.com/HyVoid/workforce-payroll-planning-)** — Monitor payroll spending, contracted hours, overtime ratios, and workforce utilization before labor burn drifts off plan.
 
 ---
 
