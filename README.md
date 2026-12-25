@@ -45,19 +45,6 @@ The **Browser Demo** (GitHub Pages) is a limited trial experience designed to he
 
 **Access both Excel editions on one page:** [Theseus Workshop — Free Core ($0) & Full Version](https://theseusworkshop.com/l/cfiphb)
 
-<!-- Additional workbook preview screenshots (Full Version sheets) -->
-<details>
-<summary><strong>Preview additional Full Version dashboards & analysis sheets</strong></summary>
-
-<br />
-
-<img width="1920" height="890" alt="Full Version Workbook Preview — Diagnostics and Scenario Analysis View 1" src="https://github.com/user-attachments/assets/35490f90-3203-4319-8113-fd25cbebaff1" />
-
-<br />
-
-<img width="1920" height="890" alt="Full Version Workbook Preview — Scenario Comparison and Executive Report View 2" src="https://github.com/user-attachments/assets/592ae429-cee7-4f41-9d0a-b144ec6ce166" />
-
-</details>
 
 ---
 
