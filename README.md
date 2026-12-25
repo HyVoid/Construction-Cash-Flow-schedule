@@ -480,11 +480,11 @@ Related tools supporting adjacent stages of construction estimating, crew planni
 
 ### Free Core, Browser Trial Source Code & Documentation — Apache License 2.0
 
-The **Free Core** spreadsheet (`START_HERE`, `00_CONFIG`, `01_INPUT`, `02_ENGINE`, `03_MODULE_A`, `04_MODULE_B`), the **interactive browser trial source code**, and all **documentation** in this repository are released under the **Apache License 2.0**. See the [`LICENSE`](LICENSE) file for the full text.
+The **Free Core** spreadsheet, the **interactive browser trial source code**, and all **documentation** in this repository are released under the **Apache License 2.0**. See the [`LICENSE`](LICENSE) file for the full text.
 
 ### Full Version & `Sample_Data_Pack.xlsx` — Commercial License
 
-The **Full Version** workbook (including the four added sheets `05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`) and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Theseus Workshop product page](https://theseusworkshop.com/l/cfiphb) and are **not** covered by the Apache License 2.0.
+The **Full Version** workbook and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Theseus Workshop product page](https://theseusworkshop.com/l/cfiphb) and are **not** covered by the Apache License 2.0.
 
 ---
 
