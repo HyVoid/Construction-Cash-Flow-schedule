@@ -1,6 +1,6 @@
 # Schedule-Driven Construction Cash Curve Workbook (Excel Template — Free Core & Full Version): Gantt Schedule, Cash Flow Forecast, S-Curve, Diagnostics & Baseline Comparison
 
-<img width="1920" height="828" alt="Construction Cash Flow Excel Template and S-Curve Dashboard Preview" src="https://github.com/user-attachments/assets/3dedcabb-bf31-4cc6-8f10-513988fa20ed" />
+<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/ca969735-578e-42e3-b24c-67710854524d" />
 
 > **Practical construction project controls, simplified into a ready-to-use Excel workbook.** Turn your Schedule of Values (bid items) and planned job dates into a **DOT-style Gantt Schedule**, a **Time-Phased Planned-Value Cash Curve**, and an **Audited Project S-Curve** reconciled back to your contract total. Start with the **Free Core** (6 sheets) to build and audit your baseline plan, or step up to the **Full Version** (10 sheets + bundled `Sample_Data_Pack.xlsx`) for 23 automated data-quality checks, baseline-vs-revised schedule comparison, and a print-ready one-page management report.
 
