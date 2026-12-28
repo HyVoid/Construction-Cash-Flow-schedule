@@ -8,11 +8,11 @@
 ![Platform](https://img.shields.io/badge/Platform-Microsoft%20Excel%20365%20%7C%20Browser%20Trial-informational.svg)
 ![Tool Type](https://img.shields.io/badge/Tool-Construction%20Schedule%20%26%20Cash%20Flow%20Analysis-success.svg)
 
-> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/Construction-Cash-Flow-schedule/) — Explore a representative schedule-driven cash-curve workflow in your browser in about 2 minutes. This trial experience demonstrates how bid dates and allocation rules shape a planned-value S-curve; it does **not** include the full calculation workbook, local project saving, audit guardrails, or extended analysis modules of the Excel editions.
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/Construction-Cash-Flow-schedule/). Explore a representative schedule-driven cash-curve workflow in your browser in about 2 minutes. This trial demonstrates how bid dates and allocation rules shape a planned-value S-curve; it does **not** include the full calculation workbook, local project saving, audit guardrails, or extended analysis modules of the Excel editions.
 >
-> **Use the Excel workbook:** Both the **Free Core ($0)** and the **Full Version** are available on the same [Theseus Workshop product page](https://theseusworkshop.com/l/cfiphb):
-> - **Free Core Workbook (`.xlsx` — Free / $0):** Order directly for **$0** on [Theseus Workshop](https://theseusworkshop.com/l/cfiphb). *Store checkout not convenient?* Leave your **email address** and **this repository name (`Construction-Cash-Flow-schedule`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request an alternative Google Sheets download link (sent within 24 hours).
-> - **Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** Select the Full Version on [Theseus Workshop](https://theseusworkshop.com/l/cfiphb) to get everything in Free Core plus four read-only analysis and reporting sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`) and the bundled `Sample_Data_Pack.xlsx`.
+> **Get the Excel workbook:** Both the **Free Core ($0)** and the **Full Version** are available on the same [Workshop product page](https://theseusworkshop.com/l/cfiphb):
+> - **Free Core Workbook (`.xlsx`, Free / $0):** Order directly for **$0** in [the Workshop](https://theseusworkshop.com/l/cfiphb). *Prefer a Google Sheets copy?* Leave your **email address** and **this repository name (`Construction-Cash-Flow-schedule`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request an alternative Google Sheets download link (sent within 24 hours).
+> - **Full Version Workbook (`.xlsx` + `Sample_Data_Pack.xlsx`):** Select the Full Version in [the Workshop](https://theseusworkshop.com/l/cfiphb) to get everything in Free Core plus four read-only analysis and reporting sheets (`05_DIAGNOSTICS`, `06_BASELINE`, `07_SCENARIO`, `08_REPORT`) and the bundled `Sample_Data_Pack.xlsx`.
 
 **Before you start**
 
@@ -43,8 +43,7 @@ The **Browser Demo** (GitHub Pages) is a limited trial experience designed to he
 | **Bundled `Sample_Data_Pack.xlsx`** (13 paste-ready test & showcase scenarios) | Sample web preset only | — | **Bundled** |
 | **License / Access Terms** | Apache 2.0 *(source code)* | Apache 2.0 *(Free / $0)* | Commercial *(one-time purchase)* |
 
-**Access both Excel editions on one page:** [Theseus Workshop — Free Core ($0) & Full Version](https://theseusworkshop.com/l/cfiphb)
-
+**View both Excel editions on one page:** [Free Core ($0) & Full Version in the Workshop](https://theseusworkshop.com/l/cfiphb)
 
 ---
 
@@ -458,12 +457,13 @@ For any free browser-based trial, do not upload production data until you have i
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool (Free Core $0 & Full Version):** [Theseus Workshop Product Page](https://theseusworkshop.com/l/cfiphb)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook (Free Core $0 & Full Version):** [View Schedule-Driven Construction Cash Curve Workbook in the Workshop](https://theseusworkshop.com/l/cfiphb)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -484,18 +484,23 @@ The **Free Core** spreadsheet, the **interactive browser trial source code**, an
 
 ### Full Version & `Sample_Data_Pack.xlsx` — Commercial License
 
-The **Full Version** workbook and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Theseus Workshop product page](https://theseusworkshop.com/l/cfiphb) and are **not** covered by the Apache License 2.0.
+The **Full Version** workbook and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Workshop product page](https://theseusworkshop.com/l/cfiphb) and are **not** covered by the Apache License 2.0.
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Schedule-Driven Construction Cash Curve Workbook in the Workshop](https://theseusworkshop.com/l/cfiphb) to compare Free Core ($0) and Full Version editions, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
